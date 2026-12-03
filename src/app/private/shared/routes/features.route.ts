@@ -11,6 +11,10 @@ export const featuresRoutes: Routes = [
           loadComponent: () => import('../../components/main/component-feature/component-feature').then((c) => c.ComponentFeature)
      },
      {
+          path: 'decorator-features',
+          loadComponent: () => import('../../components/main/decorator-features/decorator-features').then((c) => c.DecoratorFeatures)
+     },
+     {
           path: 'data-binding',
           loadComponent: () => import('../../components/main/data-binding/data-binding').then((c) => c.DataBinding)
      },

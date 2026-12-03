@@ -22,6 +22,11 @@ export class Sidebar implements OnInit {
                icon: ''
           },
           {
+               label: 'Decorator',
+               route: '/decorator-features',
+               icon: ''
+          },
+          {
                label: 'Data Binding',
                route: '/data-binding',
                icon: ''
