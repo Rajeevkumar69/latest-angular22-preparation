@@ -12,7 +12,7 @@ export const featuresRoutes: Routes = [
      },
      {
           path: 'decorator-features',
-          loadComponent: () => import('../../components/main/decorator-features/decorator-features').then((c) => c.DecoratorFeatures)
+          loadComponent: () => import('../../components/main/decorator-features/decorator-features').then((c) => c.DecoratorFeaturesComponent)
      },
      {
           path: 'data-binding',
