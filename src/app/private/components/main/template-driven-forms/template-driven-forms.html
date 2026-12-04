@@ -1,8 +1,8 @@
-<div class="container-fluid">
-     <div class="page-header mb-2">
-          <h3 class="fw-semibold mb-1">Template Driven Forms</h3>
+<div class="container-fluid py-3">
+     <div class="mb-4">
+          <h1 class="h3 fw-semibold text-dark mb-1">Template Driven Forms</h1>
      </div>
-     <div class="card border-0 shadow-sm mb-2">
+     <div class="card border shadow-sm rounded-3 mb-3">
           <div class="card-body">
                <p class="text-secondary mb-2">
                     Template Driven Forms are an Angular approach to building forms where
@@ -14,7 +14,7 @@
                <div class="row g-3">
                     <div class="col-12 col-md-6">
                          <div class="bg-light rounded-3 p-3 h-100">
-                              <h6 class="fw-semibold mb-2">
+                              <h6 class="fw-semibold mb-2 text-dark">
                                    <i class="bi bi-check-circle-fill text-success me-2"></i>
                                    Advantages
                               </h6>
@@ -29,7 +29,7 @@
 
                     <div class="col-12 col-md-6">
                          <div class="bg-light rounded-3 p-3 h-100">
-                              <h6 class="fw-semibold mb-2">
+                              <h6 class="fw-semibold mb-2 text-dark">
                                    <i class="bi bi-exclamation-circle-fill text-warning me-2"></i>
                                    Disadvantages
                               </h6>
@@ -44,7 +44,7 @@
 
                     <div class="col-12">
                          <div class="border rounded-3 p-3">
-                              <h6 class="fw-semibold mb-2">
+                              <h6 class="fw-semibold mb-2 text-dark">
                                    <i class="bi bi-lightbulb text-primary me-2"></i>
                                    When to use?
                               </h6>
@@ -60,35 +60,34 @@
 
      <div class="row g-3">
           <div class="col-12 col-lg-5">
-               <div class="card border-0 shadow-sm h-100">
+               <div class="card border shadow-sm rounded-3 h-100">
                     <div class="card-body mb-2">
                          <div class="bg-dark rounded-3 p-3">
-                              <pre class="text-light small mb-0"
-                                   style="white-space: pre-wrap; overflow-wrap: anywhere;">{{userForm.value | json}}</pre>
+                              <pre class="text-light small mb-0 text-break">{{userForm.value | json}}</pre>
                          </div>
                     </div>
                </div>
           </div>
           <div class="col-12 col-lg-7">
-               <div class="card border-0 shadow-sm h-100">
+               <div class="card border shadow-sm rounded-3 h-100">
                     <div class="card-body p-4">
 
                          <form #userForm="ngForm" (ngSubmit)="submit(userForm)" novalidate>
 
                               <div class="mb-3">
-                                   <label for="name" class="form-label fw-medium">Name</label>
+                                   <label for="name" class="form-label fw-semibold">Name</label>
                                    <input id="name" type="text" class="form-control" name="name"
                                         [(ngModel)]="formModel.name" placeholder="Enter Name" />
                               </div>
 
                               <div class="mb-3">
-                                   <label for="email" class="form-label fw-medium">Email</label>
+                                   <label for="email" class="form-label fw-semibold">Email</label>
                                    <input id="email" type="email" class="form-control" name="email"
                                         [(ngModel)]="formModel.email" placeholder="Enter Email" />
                               </div>
 
                               <div class="mb-3">
-                                   <label for="password" class="form-label fw-medium">Password</label>
+                                   <label for="password" class="form-label fw-semibold">Password</label>
                                    <input id="password" type="password" class="form-control" name="password"
                                         [(ngModel)]="formModel.password" placeholder="Enter Password" />
                               </div>
@@ -102,7 +101,7 @@
                               </div>
 
                               <div class="d-flex justify-content-center">
-                                   <button mat-raised-button color="primary" type="submit">
+                                   <button class="btn btn-primary" type="submit">
                                         Save
                                    </button>
                               </div>

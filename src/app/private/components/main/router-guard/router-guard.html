@@ -1,6 +1,6 @@
-<div class="container-fluid ">
+<div class="container-fluid py-3">
      <div class="mb-2">
-          <h4 class="page-title mb-1">Router Guards</h4>
+          <h4 class="h3 fw-semibold text-dark mb-1">Router Guards</h4>
           <p class="text-muted mb-0">Angular 22 | Control navigation and protect application routes</p>
      </div>
 
@@ -12,7 +12,7 @@
           </p>
      </blockquote>
 
-     <h6 class="fw-semibold mb-2">Types of Router Guards</h6>
+     <h6 class="fw-semibold mb-2 text-dark">Types of Router Guards</h6>
 
      <div class="table-responsive mb-2">
           <table class="table table-bordered table-sm align-middle mb-0">
@@ -59,12 +59,12 @@
           Prefer <code>CanMatch</code> for modern route matching and lazy-loading control.
      </div>
 
-     <h6 class="fw-semibold mb-2">1. CanActivate</h6>
+     <h6 class="fw-semibold mb-2 text-dark">1. CanActivate</h6>
      <p class="text-muted mb-2">
           Checks whether a user is allowed to enter a particular route.
      </p>
 
-     <pre class="bg-light border rounded p-3 mb-2"><code>export const authGuard: CanActivateFn = () =&gt; &#123;
+     <pre class="bg-light border rounded-3 p-3 mb-2"><code>export const authGuard: CanActivateFn = () =&gt; &#123;
      const auth = inject(AuthService);
      const router = inject(Router);
 
@@ -77,12 +77,12 @@
           <strong>Example:</strong> Only authenticated users can access the Dashboard.
      </p>
 
-     <h6 class="fw-semibold mb-2">2. CanActivateChild</h6>
+     <h6 class="fw-semibold mb-2 text-dark">2. CanActivateChild</h6>
      <p class="text-muted mb-2">
           Checks whether a user can access the child routes of a parent route.
      </p>
 
-     <pre class="bg-light border rounded p-3 mb-2"><code>export const childGuard: CanActivateChildFn = () =&gt; &#123;
+     <pre class="bg-light border rounded-3 p-3 mb-2"><code>export const childGuard: CanActivateChildFn = () =&gt; &#123;
      return inject(AuthService).isLoggedIn();
 &#125;;</code></pre>
 
@@ -90,12 +90,12 @@
           <strong>Example:</strong> Protect all routes under the Admin section.
      </p>
 
-     <h6 class="fw-semibold mb-2">3. CanDeactivate</h6>
+     <h6 class="fw-semibold mb-2 text-dark">3. CanDeactivate</h6>
      <p class="text-muted mb-2">
           Checks whether a user can leave the current route.
      </p>
 
-     <pre class="bg-light border rounded p-3 mb-2"><code>export const unsavedGuard: CanDeactivateFn&lt;EditFormComponent&gt; =
+     <pre class="bg-light border rounded-3 p-3 mb-2"><code>export const unsavedGuard: CanDeactivateFn&lt;EditFormComponent&gt; =
      (component) =&gt; &#123;
           return component.hasUnsavedChanges()
                ? confirm('You have unsaved changes. Leave this page?')
@@ -106,13 +106,13 @@
           <strong>Example:</strong> Show confirmation before leaving an unsaved form.
      </p>
 
-     <h6 class="fw-semibold mb-2">4. CanMatch</h6>
+     <h6 class="fw-semibold mb-2 text-dark">4. CanMatch</h6>
      <p class="text-muted mb-2">
           Decides whether a route should match the current URL.
           If it returns false, Angular can try another matching route.
      </p>
 
-     <pre class="bg-light border rounded p-3 mb-2"><code>export const roleGuard: CanMatchFn = () =&gt; &#123;
+     <pre class="bg-light border rounded-3 p-3 mb-2"><code>export const roleGuard: CanMatchFn = () =&gt; &#123;
      return inject(AuthService).hasAdminRole();
 &#125;;</code></pre>
 
@@ -120,13 +120,13 @@
           <strong>Example:</strong> Match the Admin route only for users with the Admin role.
      </p>
 
-     <h6 class="fw-semibold mb-2">5. CanLoad (Deprecated)</h6>
+     <h6 class="fw-semibold mb-2 text-dark">5. CanLoad (Deprecated)</h6>
      <p class="text-muted mb-2">
           Previously used to prevent lazy-loaded modules from loading
           when a guard returned false.
      </p>
 
-     <div class="bg-light border rounded p-3 mb-2">
+     <div class="bg-light border rounded-3 p-3 mb-2">
           <span class="badge bg-secondary mb-2">Legacy Guard</span>
           <p class="mb-0 small">
                Use <code>CanMatch</code> instead in modern Angular applications.
@@ -135,7 +135,7 @@
 
      <hr class="my-2">
 
-     <h6 class="fw-semibold mb-2">Important Points</h6>
+     <h6 class="fw-semibold mb-2 text-dark">Important Points</h6>
      <ul class="small mb-2">
           <li>Angular recommends functional guards over class-based guards.</li>
           <li>Guards can return boolean, UrlTree, RedirectCommand or asynchronous results.</li>
@@ -145,7 +145,7 @@
 
      <hr class="my-2">
 
-     <div class="border rounded p-3">
+     <div class="border rounded-3 p-3">
           <div class="d-flex align-items-start gap-2 mb-2">
                <input class="form-check-input mt-1" type="checkbox" id="routerGuardRead" [checked]="isCompleted"
                     (change)="markAsCompleted()">

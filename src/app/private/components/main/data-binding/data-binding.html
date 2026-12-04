@@ -1,12 +1,12 @@
-<div class="container-fluid">
+<div class="container-fluid py-3">
      <div class="mb-4">
-          <h2 class="fw-bold">Angular Data Binding</h2>
-          <p class="text-muted">Learn how data moves between the component and the HTML template.</p>
+          <h1 class="h3 fw-semibold text-dark mb-1">Angular Data Binding</h1>
+          <p class="text-muted mb-0">Learn how data moves between the component and the HTML template.</p>
      </div>
 
-     <div class="card shadow-sm mb-3">
+     <div class="card shadow-sm mb-3 border rounded-3">
           <div class="card-body">
-               <h5 class="fw-bold text-primary">1. Interpolation</h5>
+               <h2 class="h5 fw-semibold text-dark">1. Interpolation</h2>
                <p class="text-muted">Interpolation is used to display component data in HTML using double curly braces
                     {{ '{{ }}' }}.</p>
 
@@ -29,9 +29,9 @@
           </div>
      </div>
 
-     <div class="card shadow-sm mb-3">
+     <div class="card shadow-sm mb-3 border rounded-3">
           <div class="card-body">
-               <h5 class="fw-bold text-primary">2. Property Binding</h5>
+               <h2 class="h5 fw-semibold text-dark">2. Property Binding</h2>
                <p class="text-muted">Property Binding is used to pass component data to HTML element properties using
                     square brackets [ ].</p>
 
@@ -54,9 +54,9 @@
           </div>
      </div>
 
-     <div class="card shadow-sm mb-3">
+     <div class="card shadow-sm mb-3 border rounded-3">
           <div class="card-body">
-               <h5 class="fw-bold text-primary">3. Event Binding</h5>
+               <h2 class="h5 fw-semibold text-dark">3. Event Binding</h2>
                <p class="text-muted">Event Binding is used to call component methods when an event occurs in HTML using
                     parentheses ( ).</p>
 
@@ -84,8 +84,8 @@
                     <div class="col-md-4">
                          <label class="form-label">Mouse Events</label>
                          <div class="d-flex align-items-center gap-3">
-                              <div (mouseenter)="mouseEnter()" (mouseleave)="mouseLeave()"
-                                   style="background-color: red; height: 50px; width: 50px; border-radius: 50%;">
+                              <div class="flex-shrink-0 p-4 bg-danger rounded-circle" (mouseenter)="mouseEnter()"
+                                   (mouseleave)="mouseLeave()">
                               </div>
                               <span class="text-muted small">Move mouse over the circle</span>
                          </div>
@@ -94,9 +94,9 @@
           </div>
      </div>
 
-     <div class="card shadow-sm mb-3">
+     <div class="card shadow-sm mb-3 border rounded-3">
           <div class="card-body">
-               <h5 class="fw-bold text-primary">4. Two-Way Data Binding</h5>
+               <h2 class="h5 fw-semibold text-dark">4. Two-Way Data Binding</h2>
                <p class="text-muted">Two-Way Data Binding is used to synchronize data between the component and HTML.
                     Changes in either place are reflected in the other using [(ngModel)].</p>
 

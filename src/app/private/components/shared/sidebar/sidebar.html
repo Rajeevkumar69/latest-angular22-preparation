@@ -1,6 +1,6 @@
 <div class="d-flex">
-     <aside class="sidebar bg-dark text-white p-3">
-          <h6 class="mb-2 text-center border-bottom pb-2 text-uppercase">
+     <aside class="sidebar bg-white text-dark border-end p-3">
+          <h6 class="mb-2 text-center border-bottom text-uppercase fw-semibold text-dark">
                Angular Preparation
           </h6>
 
@@ -8,11 +8,13 @@
                <li class="nav-item" *ngFor="let item of menuItems">
                     <button class="btn btn-sm w-100 text-start d-flex align-items-center " [ngClass]="{
                         'btn-primary': isActive(item.route),
-                        'btn-dark': !isActive(item.route)
+                        'btn-light': !isActive(item.route),
+                        'text-white': isActive(item.route),
+                        'text-dark': !isActive(item.route)
                     }" (click)="navigate(item.route)">
 
                          <i [class]="item.icon"></i>
-                         <span style="font-size: 14px;">{{ item.label }}</span>
+                         <span class="small fw-medium">{{ item.label }}</span>
                     </button>
                </li>
           </ul>

@@ -1,13 +1,13 @@
-<div class="container-fluid">
+<div class="container-fluid py-3">
      <div class="mb-4">
 
-          <h2 class="fw-bold mt-2">Control Flow</h2>
-          <p class="text-secondary">Conditional Rendering and Iteration in Angular</p>
+          <h2 class="h3 fw-semibold text-dark mb-1">Control Flow</h2>
+          <p class="text-muted mb-0">Conditional Rendering and Iteration in Angular</p>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body">
-               <h5 class="fw-bold">What is Control Flow?</h5>
+               <h5 class="fw-semibold text-dark">What is Control Flow?</h5>
                <p class="text-secondary mb-0">
                     Control Flow allows us to control how and when HTML elements
                     are displayed based on conditions and collections.
@@ -25,9 +25,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-header bg-white">
-               <h5 class="fw-bold mb-0">01. &#64;if and &#64;else</h5>
+               <h5 class="fw-semibold mb-0 text-dark">01. &#64;if and &#64;else</h5>
                <small class="text-secondary">Conditional Rendering</small>
           </div>
 
@@ -40,7 +40,7 @@
 
                     <div class="col-md-6">
                          <div class="border rounded-3 p-3 h-100">
-                              <h6 class="fw-bold">Example 1: Show / Hide Div</h6>
+                              <h6 class="fw-semibold text-dark">Example 1: Show / Hide Div</h6>
 
                               @if (isDivVisible) {
                               <div class="alert alert-success mt-3">
@@ -56,7 +56,7 @@
 
                     <div class="col-md-6">
                          <div class="border rounded-3 p-3 h-100">
-                              <h6 class="fw-bold">Example 2: Offer Code</h6>
+                              <h6 class="fw-semibold text-dark">Example 2: Offer Code</h6>
 
                               <div class="form-check my-3">
                                    <input class="form-check-input" type="checkbox" id="offer"
@@ -78,7 +78,7 @@
 
                     <div class="col-12">
                          <div class="border rounded-3 p-3">
-                              <h6 class="fw-bold">Example 3: Order Status</h6>
+                              <h6 class="fw-semibold text-dark">Example 3: Order Status</h6>
 
                               <select class="form-select mb-3" [(ngModel)]="orderStatus">
                                    <option value="new">New</option>
@@ -111,9 +111,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-header bg-white">
-               <h5 class="fw-bold mb-0">02. &#64;for and &#64;empty</h5>
+               <h5 class="fw-semibold mb-0 text-dark">02. &#64;for and &#64;empty</h5>
                <small class="text-secondary">Looping through collections</small>
           </div>
 
@@ -124,13 +124,13 @@
                </p>
 
                <div class="d-flex justify-content-between mb-3">
-                    <h6 class="fw-bold">City List</h6>
+                    <h6 class="fw-semibold text-dark">City List</h6>
                     <button class="btn btn-outline-danger btn-sm" (click)="clearCity()">Clear List</button>
                </div>
 
                <div class="row g-2">
                     @for (city of cityList; track city; let i = $index) {
-                    <div class="col-6 col-md-4">
+                    <div class="col-12 col-sm-6 col-md-4">
                          <div class="border rounded-3 p-3">
                               <small class="text-secondary">City {{ i + 1 }}</small>
                               <div class="fw-semibold">{{ city }}</div>
@@ -149,9 +149,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-header bg-white">
-               <h5 class="fw-bold mb-0">03. &#64;switch, &#64;case and &#64;default</h5>
+               <h5 class="fw-semibold mb-0 text-dark">03. &#64;switch, &#64;case and &#64;default</h5>
                <small class="text-secondary">Multiple Condition Matching</small>
           </div>
 
@@ -202,9 +202,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm">
+     <div class="card shadow-sm border rounded-3">
           <div class="card-body">
-               <h5 class="fw-bold mb-3">Interview Quick Notes</h5>
+               <h5 class="fw-semibold mb-3 text-dark">Interview Quick Notes</h5>
 
                <div class="table-responsive">
                     <table class="table table-bordered align-middle mb-0">

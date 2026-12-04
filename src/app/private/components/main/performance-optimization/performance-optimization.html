@@ -1,13 +1,13 @@
-<div class="container-fluid">
+<div class="container-fluid py-3">
      <div class="mb-3">
-          <h3 class="page-title mt-2">Performance Optimization</h3>
-          <p class="text-secondary mb-0">
+          <h3 class="h3 fw-semibold text-dark mb-1">Performance Optimization</h3>
+          <p class="text-muted mb-0">
                Performance optimization helps Angular applications run faster,
                respond smoothly and provide a better user experience.
           </p>
      </div>
      <section class="mb-2">
-          <h5 class="fw-semibold">Why Performance Optimization?</h5>
+          <h5 class="fw-semibold text-dark">Why Performance Optimization?</h5>
           <p>
                As an application grows, it may contain many components, large amounts
                of data, API calls, images and complex calculations. Handling these
@@ -25,7 +25,7 @@
      </section>
 
      <section class="mb-2">
-          <h5 class="fw-semibold">Performance Optimization Techniques</h5>
+          <h5 class="fw-semibold text-dark">Performance Optimization Techniques</h5>
           <ol class="text-secondary mb-0">
                <li>Track keyword using &#64;for.</li>
                <li>Signals and computed values.</li>
@@ -39,7 +39,7 @@
      <hr>
 
      <section class="mb-2">
-          <h5 class="fw-semibold">1. &#64;for and Track Keyword</h5>
+          <h5 class="fw-semibold text-dark">1. &#64;for and Track Keyword</h5>
 
           <p>
                Angular uses the track expression to identify each item in a list.
@@ -47,14 +47,14 @@
                recreating the entire list.
           </p>
 
-          <div class="bg-light rounded p-2 mb-3">
+          <div class="bg-light rounded-3 p-2 mb-3">
                <pre class="mb-0"><code>{{ '@for (user of users(); track user.id) {' }}
     {{ '{{ user.name }}' }}
 {{ '}' }}</code></pre>
           </div>
 
           <div class="d-flex justify-content-between align-items-center mb-2">
-               <h6 class="fw-semibold mb-0">Users List</h6>
+               <h6 class="fw-semibold mb-0 text-dark">Users List</h6>
                <button class="btn btn-primary btn-sm" (click)="addUser()">
                     <i class="bi bi-plus-lg me-1"></i> Add User
                </button>
@@ -78,27 +78,27 @@
      <hr>
 
      <section class="mb-2">
-          <h5 class="fw-semibold">2. Signals and Computed Values</h5>
+          <h5 class="fw-semibold text-dark">2. Signals and Computed Values</h5>
 
           <p>
                Signals track changes in values and identify which parts of the UI
                depend on those values.
           </p>
 
-          <div class="bg-light rounded p-2 mb-3">
+          <div class="bg-light rounded-3 p-2 mb-3">
                <pre class="mb-0"><code>count = signal(1);
 
 doubleCount = computed(() => count() * 2);</code></pre>
           </div>
 
           <div class="row g-3 align-items-center mb-2">
-               <div class="col-6">
+               <div class="col-12 col-sm-6">
                     <p class="text-secondary mb-1">Count</p>
-                    <h3 class="text-primary mb-0">{{ count() }}</h3>
+                    <h3 class="text-primary mb-0 fw-semibold">{{ count() }}</h3>
                </div>
-               <div class="col-6">
+               <div class="col-12 col-sm-6">
                     <p class="text-secondary mb-1">Double Count</p>
-                    <h3 class="text-success mb-0">{{ doubleCount() }}</h3>
+                    <h3 class="text-success mb-0 fw-semibold">{{ doubleCount() }}</h3>
                </div>
           </div>
 
@@ -115,19 +115,19 @@ doubleCount = computed(() => count() * 2);</code></pre>
      <hr>
 
      <section class="mb-2">
-          <h5 class="fw-semibold">3. OnPush Change Detection</h5>
+          <h5 class="fw-semibold text-dark">3. OnPush Change Detection</h5>
 
           <p>
                OnPush helps Angular focus on components that need updating instead
                of checking everything unnecessarily.
           </p>
 
-          <div class="bg-light rounded p-2 mb-3">
+          <div class="bg-light rounded-3 p-2 mb-3">
                <pre class="mb-0"><code>changeDetection: ChangeDetectionStrategy.OnPush</code></pre>
           </div>
 
           <p class="text-secondary mb-1">Current Count</p>
-          <h3 class="text-primary">{{ count() }}</h3>
+          <h3 class="text-primary fw-semibold">{{ count() }}</h3>
 
           <button class="btn btn-primary btn-sm" (click)="incrementCount()">
                Increment Count
@@ -144,7 +144,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
      <hr>
 
      <section class="mb-2">
-          <h5 class="fw-semibold">4. Lazy Loading</h5>
+          <h5 class="fw-semibold text-dark">4. Lazy Loading</h5>
 
           <p>
                Lazy loading loads a component only when the user navigates to its
@@ -152,7 +152,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
           </p>
 
           <p class="fw-semibold mb-2">Before Lazy Loading</p>
-          <div class="bg-light rounded p-2 mb-3">
+          <div class="bg-light rounded-3 p-2 mb-3">
                <pre class="mb-0"><code>{{ '{' }}
     path: 'forms',
     component: AngularFormsComponent
@@ -160,7 +160,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
           </div>
 
           <p class="fw-semibold mb-2">After Lazy Loading</p>
-          <div class="bg-light rounded p-2 mb-3">
+          <div class="bg-light rounded-3 p-2 mb-3">
                <pre class="mb-0"><code>{{ '{' }}
     path: 'forms',
     loadComponent: () => import(
@@ -177,14 +177,14 @@ doubleCount = computed(() => count() * 2);</code></pre>
      <hr>
 
      <section class="mb-2">
-          <h5 class="fw-semibold">5. &#64;defer Block</h5>
+          <h5 class="fw-semibold text-dark">5. &#64;defer Block</h5>
 
           <p>
                The &#64;defer block delays loading non-critical components until they
                are needed.
           </p>
 
-          <div class="bg-light rounded p-2 mb-3">
+          <div class="bg-light rounded-3 p-2 mb-3">
                <pre class="mb-0"><code>{{ '@defer (on viewport) {' }}
     &lt;app-child-forms-demo&gt;&lt;/app-child-forms-demo&gt;
 {{ '} @placeholder {' }}
@@ -197,7 +197,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
           @defer (on viewport) {
           <app-child-forms-demo></app-child-forms-demo>
           } @placeholder {
-          <div class="bg-light rounded p-3 text-center">
+          <div class="bg-light rounded-3 p-3 text-center">
                <p class="mb-0 text-secondary">
                     Scroll down to load Angular Forms.
                </p>
@@ -218,7 +218,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
      <hr>
 
      <section class="mb-2">
-          <h5 class="fw-semibold">6. Avoiding Unnecessary Computations</h5>
+          <h5 class="fw-semibold text-dark">6. Avoiding Unnecessary Computations</h5>
 
           <p>
                Calling a method directly inside a template can cause repeated
@@ -227,7 +227,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
           </p>
 
           <p class="fw-semibold mb-2">Avoid This Approach</p>
-          <div class="bg-light rounded p-2 mb-3">
+          <div class="bg-light rounded-3 p-2 mb-3">
                <pre class="mb-0"><code>calculateTotal() {{ '{' }}
     return this.products().reduce(
         (sum, product) => sum + product.price, 0
@@ -236,7 +236,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
           </div>
 
           <p class="fw-semibold mb-2">Use Computed Signal</p>
-          <div class="bg-light rounded p-2 mb-3">
+          <div class="bg-light rounded-3 p-2 mb-3">
                <pre class="mb-0"><code>total = computed(() =>
     this.products().reduce(
         (sum, product) => sum + product.price, 0
@@ -245,7 +245,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
           </div>
 
           <div class="d-flex justify-content-between align-items-center mb-2">
-               <h6 class="fw-semibold mb-0">Shopping Cart</h6>
+               <h6 class="fw-semibold mb-0 text-dark">Shopping Cart</h6>
                <button class="btn btn-outline-primary btn-sm" (click)="addProduct()">
                     <i class="bi bi-plus-lg me-1"></i> Add Product
                </button>
@@ -287,13 +287,13 @@ doubleCount = computed(() => count() * 2);</code></pre>
      </section>
      <hr>
      <section class="mb-2">
-          <h5 class="fw-semibold">7. Performance Profiling</h5>
+          <h5 class="fw-semibold text-dark">7. Performance Profiling</h5>
           <p>
                Before applying optimization techniques, identify where the
                performance problem is occurring.
           </p>
           <div class="row g-3 mb-3">
-               <div class="col-6">
+               <div class="col-12 col-sm-6">
                     <p class="fw-semibold mb-1">Slow Page Loading</p>
                     <ul class="text-secondary small">
                          <li>Bundle sizes</li>
@@ -301,7 +301,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
                          <li>Images</li>
                     </ul>
                </div>
-               <div class="col-6">
+               <div class="col-12 col-sm-6">
                     <p class="fw-semibold mb-1">Slow Interactions</p>
                     <ul class="text-secondary small">
                          <li>Template expressions</li>
@@ -354,7 +354,7 @@ doubleCount = computed(() => count() * 2);</code></pre>
      </section>
      <hr>
      <section class="mb-2">
-          <h5 class="fw-semibold">Conclusion</h5>
+          <h5 class="fw-semibold text-dark">Conclusion</h5>
           <p class="text-secondary mb-0">
                Performance optimization is about identifying performance problems
                and choosing the right solution. These techniques reduce unnecessary

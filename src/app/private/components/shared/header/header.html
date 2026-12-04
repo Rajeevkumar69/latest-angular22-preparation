@@ -1,4 +1,4 @@
-<nav class="navbar navbar-light bg-light sticky-top shadow-sm">
+<nav class="navbar bg-white border-bottom sticky-top shadow-sm">
      <div class="container-fluid">
           <a class="navbar-brand mb-0">
                <img class="img" src="https://img.icons8.com/fluent/1200/angularjs.jpg" alt="Angular Logo">
@@ -6,20 +6,20 @@
 
           <div class="d-flex align-items-center gap-3">
                <div class="nav-item dropdown">
-                    <a class="nav-link dropdown-toggle cursor-pointer" role="button" data-bs-toggle="dropdown"
+                    <button class="nav-link dropdown-toggle btn p-0 text-dark" type="button" data-bs-toggle="dropdown"
                          aria-expanded="false">
                          {{ selectedUserType || 'Select User' }}
-                    </a>
+                    </button>
                     <ul class="dropdown-menu dropdown-menu-end">
                          <li>
-                              <a class="dropdown-item cursor-pointer" (click)="toogleUserType('Admin')">
+                              <button type="button" class="dropdown-item" (click)="toogleUserType('Admin')">
                                    Admin
-                              </a>
+                              </button>
                          </li>
                          <li>
-                              <a class="dropdown-item cursor-pointer" (click)="toogleUserType('Tenant')">
+                              <button type="button" class="dropdown-item" (click)="toogleUserType('Tenant')">
                                    Tenant
-                              </a>
+                              </button>
                          </li>
                     </ul>
                </div>

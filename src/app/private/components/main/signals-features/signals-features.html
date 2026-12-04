@@ -1,8 +1,8 @@
-<div class="container-fluid signals-page">
+<div class="container-fluid py-3">
      <div class="d-flex justify-content-between align-items-center mb-4">
           <div>
-               <h3 class="fw-bold mb-1">Angular Signals</h3>
-               <p class="text-secondary mb-0">Manage reactive state and build efficient, responsive applications.</p>
+               <h3 class="h3 fw-semibold text-dark mb-1">Angular Signals</h3>
+               <p class="text-muted mb-0">Manage reactive state and build efficient, responsive applications.</p>
           </div>
           <button type="button" class="btn btn-warning px-3 py-2" (click)="goToAdvanceSignalPage()">Advance
                Signal</button>
@@ -11,9 +11,9 @@
 
      <div class="row">
           <div class="col-12">
-               <div class="card border-0 shadow-sm mb-4">
+               <div class="card shadow-sm mb-4 border rounded-3">
                     <div class="card-header bg-white border-bottom py-3">
-                         <h5 class="mb-1 fw-bold">Component Communication Using Signals</h5>
+                         <h5 class="mb-1 fw-semibold text-dark">Component Communication Using Signals</h5>
                          <p class="">
                               Component communication is a process by which different components in Angular application
                               share data send information & Intrect with each others.
@@ -29,13 +29,13 @@
                                    <div class="border rounded-3 p-3 h-100">
                                         <div class="d-flex align-items-center gap-2 mb-2">
                                              <span class="badge bg-primary">01</span>
-                                             <h6 class="fw-bold mb-0">input()</h6>
+                                             <h6 class="fw-semibold mb-0 text-dark">input()</h6>
                                              <span class="badge bg-light text-primary ms-auto">Parent → Child</span>
                                         </div>
                                         <p class="text-muted small mb-2">
                                              Passes data from a parent to its child component.
                                         </p>
-                                        <div class="bg-light rounded p-2">
+                                        <div class="bg-light rounded-3 p-2">
                                              <small class="fw-semibold">Example</small>
                                              <p class="small mb-0">Display parent component data inside a child
                                                   component.</p>
@@ -47,13 +47,13 @@
                                    <div class="border rounded-3 p-3 h-100">
                                         <div class="d-flex align-items-center gap-2 mb-2">
                                              <span class="badge bg-success">02</span>
-                                             <h6 class="fw-bold mb-0">output()</h6>
+                                             <h6 class="fw-semibold mb-0 text-dark">output()</h6>
                                              <span class="badge bg-light text-success ms-auto">Child → Parent</span>
                                         </div>
                                         <p class="text-muted small mb-2">
                                              Sends data or events from a child to its parent component.
                                         </p>
-                                        <div class="bg-light rounded p-2">
+                                        <div class="bg-light rounded-3 p-2">
                                              <small class="fw-semibold">Example</small>
                                              <p class="small mb-0">Emit child form data to the parent when the Save
                                                   button is clicked.</p>
@@ -65,13 +65,13 @@
                                    <div class="border rounded-3 p-3 h-100">
                                         <div class="d-flex align-items-center gap-2 mb-2">
                                              <span class="badge bg-info text-dark">03</span>
-                                             <h6 class="fw-bold mb-0">model()</h6>
+                                             <h6 class="fw-semibold mb-0 text-dark">model()</h6>
                                              <span class="badge bg-light text-info ms-auto">Two-way</span>
                                         </div>
                                         <p class="text-muted small mb-2">
                                              Enables two-way data binding between parent and child components.
                                         </p>
-                                        <div class="bg-light rounded p-2">
+                                        <div class="bg-light rounded-3 p-2">
                                              <small class="fw-semibold">Example</small>
                                              <p class="small mb-0">Update a value in the child and automatically reflect
                                                   the change in the parent.</p>
@@ -83,14 +83,14 @@
                                    <div class="border rounded-3 p-3 h-100">
                                         <div class="d-flex align-items-center gap-2 mb-2">
                                              <span class="badge bg-warning text-dark">04</span>
-                                             <h6 class="fw-bold mb-0">Service + signal()</h6>
+                                             <h6 class="fw-semibold mb-0 text-dark">Service + signal()</h6>
                                              <span class="badge bg-light text-warning ms-auto">Unrelated</span>
                                         </div>
                                         <p class="text-muted small mb-2">
                                              Shares reactive state between components that do not have a direct
                                              parent-child relationship.
                                         </p>
-                                        <div class="bg-light rounded p-2">
+                                        <div class="bg-light rounded-3 p-2">
                                              <small class="fw-semibold">Example</small>
                                              <p class="small mb-0">Share logged-in user information between Header and
                                                   Dashboard components.</p>
@@ -102,7 +102,7 @@
                                    <div class="border rounded-3 p-3">
                                         <div class="d-flex align-items-center gap-2 mb-2">
                                              <span class="badge bg-secondary">05</span>
-                                             <h6 class="fw-bold mb-0">viewChild()</h6>
+                                             <h6 class="fw-semibold mb-0 text-dark">viewChild()</h6>
                                              <span class="badge bg-light text-secondary ms-auto">Parent → Child
                                                   Reference</span>
                                         </div>
@@ -110,7 +110,7 @@
                                              Accesses a child component instance, its properties, and its methods from
                                              the parent component.
                                         </p>
-                                        <div class="bg-light rounded p-2">
+                                        <div class="bg-light rounded-3 p-2">
                                              <small class="fw-semibold">Example</small>
                                              <p class="small mb-0">Call a child component's resetForm() method directly
                                                   from the parent component.</p>
@@ -123,15 +123,15 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-3">1. What are Signals?</h5>
+               <h5 class="fw-semibold mb-3 text-dark">1. What are Signals?</h5>
                <p class="text-secondary mb-3">
                     A Signal is a reactive wrapper around a value that Angular can track.
                     When its value changes, Angular knows which parts of the application depend on it.
                </p>
 
-               <div class="bg-light rounded p-3 mb-3">
+               <div class="bg-light rounded-3 p-3 mb-3">
                     <code>count = signal(0);</code>
                </div>
 
@@ -142,32 +142,32 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-3">2. Why do we need Signals?</h5>
+               <h5 class="fw-semibold mb-3 text-dark">2. Why do we need Signals?</h5>
                <div class="row g-3">
                     <div class="col-12 col-md-6">
-                         <div class="p-3 bg-light rounded h-100">
+                         <div class="p-3 bg-light rounded-3 h-100">
                               <strong>Reactive State Management</strong>
                               <p class="text-secondary small mb-0">Manage application state reactively.</p>
                          </div>
                     </div>
                     <div class="col-12 col-md-6">
-                         <div class="p-3 bg-light rounded h-100">
+                         <div class="p-3 bg-light rounded-3 h-100">
                               <strong>Automatic UI Updates</strong>
                               <p class="text-secondary small mb-0">Update dependent template expressions when state
                                    changes.</p>
                          </div>
                     </div>
                     <div class="col-12 col-md-6">
-                         <div class="p-3 bg-light rounded h-100">
+                         <div class="p-3 bg-light rounded-3 h-100">
                               <strong>Precise Reactivity</strong>
                               <p class="text-secondary small mb-0">Track which signals are read by dependent
                                    computations and views.</p>
                          </div>
                     </div>
                     <div class="col-12 col-md-6">
-                         <div class="p-3 bg-light rounded h-100">
+                         <div class="p-3 bg-light rounded-3 h-100">
                               <strong>Modern State Management</strong>
                               <p class="text-secondary small mb-0">Build reactive features with Angular's built-in APIs.
                               </p>
@@ -177,12 +177,12 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-3">3. Creating Signals</h5>
+               <h5 class="fw-semibold mb-3 text-dark">3. Creating Signals</h5>
                <p class="text-secondary">Signals can store different types of values.</p>
 
-               <div class="bg-light rounded p-3">
+               <div class="bg-light rounded-3 p-3">
                     <pre class="mb-0"><code>count = signal(0);
 
 name = signal("ABC");
@@ -199,21 +199,21 @@ user = signal(&#123;
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-3">4. Reading Signals in Template</h5>
+               <h5 class="fw-semibold mb-3 text-dark">4. Reading Signals in Template</h5>
                <p class="text-secondary">
                     Call the signal using parentheses to access its current value.
                </p>
 
-               <div class="bg-light rounded p-3 mb-3">
+               <div class="bg-light rounded-3 p-3 mb-3">
                     <code>{{ count() }}</code>
                </div>
 
                <div class="d-flex align-items-center justify-content-between flex-wrap gap-3">
                     <div>
                          <span class="text-secondary small">Current Count</span>
-                         <h2 class="fw-bold mb-0">{{ count() }}</h2>
+                         <h2 class="fw-semibold mb-0 text-dark">{{ count() }}</h2>
                     </div>
                     <div class="d-flex gap-2 flex-wrap">
                          <button class="btn btn-primary" type="button" (click)="increment()">Increment</button>
@@ -223,7 +223,7 @@ user = signal(&#123;
                     </div>
                </div>
 
-               <div class="bg-light rounded p-3 mt-3">
+               <div class="bg-light rounded-3 p-3 mt-3">
                     <pre class="mb-0"><code>count.set(10);
 
 count.update(value => value + 1);</code></pre>
@@ -231,18 +231,18 @@ count.update(value => value + 1);</code></pre>
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-2">5. Types of Signals</h5>
+               <h5 class="fw-semibold mb-2 text-dark">5. Types of Signals</h5>
                <p class="text-secondary">Angular provides two main types of signals.</p>
 
                <div class="row g-3">
                     <div class="col-12 col-md-6">
-                         <div class="border rounded p-3 h-100">
-                              <h6 class="fw-bold text-primary">Writable Signal</h6>
+                         <div class="border rounded-3 p-3 h-100">
+                              <h6 class="fw-semibold text-primary">Writable Signal</h6>
                               <p class="text-secondary small">Created using signal(). Its value can be read and modified
                                    using set() and update().</p>
-                              <pre class="bg-light rounded p-2 mb-0"><code>count = signal(0);
+                              <pre class="bg-light rounded-3 p-2 mb-0"><code>count = signal(0);
 
 count.set(10);
 
@@ -251,11 +251,11 @@ count.update(value => value + 1);</code></pre>
                     </div>
 
                     <div class="col-12 col-md-6">
-                         <div class="border rounded p-3 h-100">
-                              <h6 class="fw-bold text-primary">Computed Signal</h6>
+                         <div class="border rounded-3 p-3 h-100">
+                              <h6 class="fw-semibold text-primary">Computed Signal</h6>
                               <p class="text-secondary small">Created using computed(). Its value is derived from other
                                    signals and is read-only.</p>
-                              <pre class="bg-light rounded p-2 mb-0"><code>price = signal(100);
+                              <pre class="bg-light rounded-3 p-2 mb-0"><code>price = signal(100);
 quantity = signal(2);
 
 total = computed(
@@ -267,47 +267,47 @@ total = computed(
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-3">6. Advanced Signals</h5>
+               <h5 class="fw-semibold mb-3 text-dark">6. Advanced Signals</h5>
 
-               <div class="border rounded p-3 mb-3">
-                    <h6 class="fw-bold">Computed Signal</h6>
+               <div class="border rounded-3 p-3 mb-3">
+                    <h6 class="fw-semibold text-dark">Computed Signal</h6>
                     <p class="text-secondary small">
                          A computed signal derives its value from one or more existing signals.
                          Angular tracks its dependencies automatically.
                     </p>
 
                     <div class="row g-3 mb-3">
-                         <div class="col-6">
+                         <div class="col-12 col-sm-6">
                               <label class="form-label small text-secondary">Price</label>
                               <input type="number" class="form-control" [value]="price()" (input)="updatePrice($event)">
                          </div>
-                         <div class="col-6">
+                         <div class="col-12 col-sm-6">
                               <label class="form-label small text-secondary">Quantity</label>
                               <input type="number" class="form-control" [value]="quantity()"
                                    (input)="updateQuantity($event)">
                          </div>
                     </div>
 
-                    <div class="bg-light rounded p-3">
+                    <div class="bg-light rounded-3 p-3">
                          <span class="text-secondary small">Calculated Total</span>
-                         <h4 class="fw-bold mb-0">{{ total() }}</h4>
+                         <h4 class="fw-semibold mb-0 text-dark">{{ total() }}</h4>
                     </div>
 
-                    <pre class="bg-light rounded p-3 mt-3 mb-0"><code>total = computed(
+                    <pre class="bg-light rounded-3 p-3 mt-3 mb-0"><code>total = computed(
      () => this.price() * this.quantity()
 );</code></pre>
                </div>
 
-               <div class="border rounded p-3 mb-3">
-                    <h6 class="fw-bold">Effect API</h6>
+               <div class="border rounded-3 p-3 mb-3">
+                    <h6 class="fw-semibold text-dark">Effect API</h6>
                     <p class="text-secondary small">
                          effect() runs a side-effect function when signals read inside it change.
                          It is useful for logging, analytics and synchronizing with external APIs
                          such as browser storage.
                     </p>
-                    <pre class="bg-light rounded p-3 mb-0"><code>effect(() => &#123;
+                    <pre class="bg-light rounded-3 p-3 mb-0"><code>effect(() => &#123;
      console.log('Theme:', this.theme());
 
      localStorage.setItem(
@@ -317,38 +317,38 @@ total = computed(
 &#125;);</code></pre>
                </div>
 
-               <div class="border rounded p-3">
-                    <h6 class="fw-bold">asReadonly() API</h6>
+               <div class="border rounded-3 p-3">
+                    <h6 class="fw-semibold text-dark">asReadonly() API</h6>
                     <p class="text-secondary small">
                          Creates a read-only view of a writable signal. Consumers can read
                          its value but cannot modify it using set() or update().
                     </p>
-                    <pre class="bg-light rounded p-3 mb-0"><code>count = signal(0);
+                    <pre class="bg-light rounded-3 p-3 mb-0"><code>count = signal(0);
 
 readOnlyCount = this.count.asReadonly();</code></pre>
                </div>
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-3">7. Signals with Service</h5>
+               <h5 class="fw-semibold mb-3 text-dark">7. Signals with Service</h5>
                <p class="text-secondary">
                     Signals can be maintained inside an Angular service and shared between components
                     through dependency injection.
                </p>
 
                <div class="row g-3 mb-3">
-                    <div class="col-6">
-                         <div class="bg-light rounded p-3">
+                    <div class="col-12 col-sm-6">
+                         <div class="bg-light rounded-3 p-3">
                               <span class="text-secondary small">Cart Count</span>
-                              <h4 class="fw-bold mb-0">{{ cartService.count() }}</h4>
+                              <h4 class="fw-semibold mb-0 text-dark">{{ cartService.count() }}</h4>
                          </div>
                     </div>
-                    <div class="col-6">
-                         <div class="bg-light rounded p-3">
+                    <div class="col-12 col-sm-6">
+                         <div class="bg-light rounded-3 p-3">
                               <span class="text-secondary small">Current Theme</span>
-                              <h4 class="fw-bold mb-0">{{ cartService.theme() }}</h4>
+                              <h4 class="fw-semibold mb-0 text-dark">{{ cartService.theme() }}</h4>
                          </div>
                     </div>
                </div>
@@ -359,18 +359,18 @@ readOnlyCount = this.count.asReadonly();</code></pre>
                          Theme</button>
                </div>
 
-               <pre class="bg-light rounded p-3 mt-3 mb-0"><code>cartService.count()
+               <pre class="bg-light rounded-3 p-3 mt-3 mb-0"><code>cartService.count()
 
 cartService.theme()</code></pre>
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-3">8. Important Notes</h5>
+               <h5 class="fw-semibold mb-3 text-dark">8. Important Notes</h5>
 
                <div class="mb-3">
-                    <h6 class="fw-bold">Computed()</h6>
+                    <h6 class="fw-semibold text-dark">Computed()</h6>
                     <ul class="text-secondary mb-0">
                          <li>Derived State: Creates a value based on one or more existing signals.</li>
                          <li>Lazy Evaluation: The computed value is evaluated when it is read.</li>
@@ -384,7 +384,7 @@ cartService.theme()</code></pre>
                <hr>
 
                <div class="mb-3">
-                    <h6 class="fw-bold">Effect()</h6>
+                    <h6 class="fw-semibold text-dark">Effect()</h6>
                     <ul class="text-secondary mb-0">
                          <li>Reactive Side Effect: Runs in response to changes in signals it reads.</li>
                          <li>Logging: Useful for debugging and application monitoring.</li>
@@ -397,7 +397,7 @@ cartService.theme()</code></pre>
                <hr>
 
                <div>
-                    <h6 class="fw-bold">asReadonly()</h6>
+                    <h6 class="fw-semibold text-dark">asReadonly()</h6>
                     <ul class="text-secondary mb-0">
                          <li>Creates a read-only view of a writable signal.</li>
                          <li>Prevents consumers from directly calling set() or update().</li>
@@ -416,14 +416,14 @@ cartService.theme()</code></pre>
 
 
 
-<div class="container-fluid">
+<div class="container-fluid py-3">
      <div class="row mt-2 mb-2">
           <div class="col-12 col-md-6">
                <p>Parent Component</p>
-               <h6>Example of output signal</h6>
+               <h6 class="fw-semibold text-dark">Example of output signal</h6>
 
-               <div class="card p-3 mt-2">
-                    <h5>User Form Data Received From Child</h5>
+               <div class="card p-3 mt-2 border shadow-sm rounded-3">
+                    <h5 class="fw-semibold text-dark">User Form Data Received From Child</h5>
 
                     @if (userData) {
                     <p><b>Username:</b> {{ userData.username }}</p>
@@ -435,9 +435,9 @@ cartService.theme()</code></pre>
 
                <div class="row mt-2 mb-2">
                     <div class="col-12">
-                         <h6>Example of model signal</h6>
-                         <div class="card p-3">
-                              <h5>Parent Component</h5>
+                         <h6 class="fw-semibold text-dark">Example of model signal</h6>
+                         <div class="card p-3 border shadow-sm rounded-3">
+                              <h5 class="fw-semibold text-dark">Parent Component</h5>
 
                               <p>
                                    Modal Status:
@@ -446,7 +446,7 @@ cartService.theme()</code></pre>
                                    </span>
                               </p>
 
-                              <button mat-raised-button color="primary" (click)="openModal()">
+                              <button class="btn btn-primary" (click)="openModal()">
                                    Open Modal
                               </button>
                          </div>
@@ -454,13 +454,13 @@ cartService.theme()</code></pre>
                </div>
                <div class="row mt-2 mb-2">
                     <div class="col-12 col-md-12">
-                         <h6>Example of view child</h6>
+                         <h6 class="fw-semibold text-dark">Example of view child</h6>
                          <p>Child Component Count: {{ childComponent()?.count() ?? 0 }} </p>
 
                          <div class="d-flex gap-2">
-                              <button mat-raised-button color="primary" (click)="increment()">Increment</button>
-                              <button mat-raised-button color="warn" (click)="decrement()">Decrement</button>
-                              <button mat-raised-button (click)="reset()">Reset</button>
+                              <button class="btn btn-primary" (click)="increment()">Increment</button>
+                              <button class="btn btn-outline-danger" (click)="decrement()">Decrement</button>
+                              <button class="btn btn-outline-secondary" (click)="reset()">Reset</button>
                          </div>
                     </div>
                </div>

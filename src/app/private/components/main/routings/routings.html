@@ -1,15 +1,15 @@
-<div class="container-fluid routing-page">
+<div class="container-fluid py-3">
 
-     <div class="page-header mb-4">
-          <h2 class="fw-bold mb-2">Angular Routing</h2>
+     <div class="mb-4">
+          <h2 class="h3 fw-semibold text-dark mb-1">Angular Routing</h2>
           <p class="text-muted mb-0">
                Understand how Angular navigates between different pages without reloading the entire application.
           </p>
      </div>
 
-     <div class="card intro-card mb-4">
+     <div class="card border-start border-4 border-primary mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="fw-bold">What is Angular Routing?</h5>
+               <h5 class="fw-semibold text-dark">What is Angular Routing?</h5>
                <p class="mb-2">
                     Angular Routing is a feature that allows users to navigate between different views or components
                     of an application without refreshing the entire browser page.
@@ -20,9 +20,9 @@
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">1. Why do we need Angular Routing?</h5>
+               <h5 class="fw-semibold text-dark">1. Why do we need Angular Routing?</h5>
                <p class="text-muted">Routing helps us build Single Page Applications (SPA) with multiple views.</p>
 
                <ul class="mb-0">
@@ -36,15 +36,15 @@
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">2. Basic Routing Configuration</h5>
+               <h5 class="fw-semibold text-dark">2. Basic Routing Configuration</h5>
                <p class="text-muted">
                     Routes define which component should be displayed for a particular URL path.
                </p>
 
                <p class="fw-semibold mb-2">app.routes.ts</p>
-               <pre class="code-example"><code>import &#123; Routes &#125; from '@angular/router';
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>import &#123; Routes &#125; from '@angular/router';
 import &#123; HomeComponent &#125; from './home/home.component';
 import &#123; AboutComponent &#125; from './about/about.component';
 
@@ -65,14 +65,14 @@ export const routes: Routes = [
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">3. Router Outlet</h5>
+               <h5 class="fw-semibold text-dark">3. Router Outlet</h5>
                <p class="text-muted">
                     Router Outlet is a placeholder where Angular displays the component matching the current route.
                </p>
 
-               <pre class="code-example"><code>&lt;nav&gt;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&lt;nav&gt;
      &lt;a routerLink="/home"&gt;Home&lt;/a&gt;
      &lt;a routerLink="/about"&gt;About&lt;/a&gt;
 &lt;/nav&gt;
@@ -83,14 +83,14 @@ export const routes: Routes = [
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">4. RouterLink</h5>
+               <h5 class="fw-semibold text-dark">4. RouterLink</h5>
                <p class="text-muted">
                     RouterLink is a directive used to navigate between routes without reloading the entire page.
                </p>
 
-               <pre class="code-example"><code>&lt;a routerLink="/home"&gt;Home&lt;/a&gt;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&lt;a routerLink="/home"&gt;Home&lt;/a&gt;
 &lt;a routerLink="/about"&gt;About&lt;/a&gt;
 
 &lt;button (click)="goToHome()"&gt;
@@ -98,7 +98,7 @@ export const routes: Routes = [
 &lt;/button&gt;</code></pre>
 
                <p class="fw-semibold mt-3 mb-2">TypeScript</p>
-               <pre class="code-example"><code>import &#123; Router &#125; from '@angular/router';
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>import &#123; Router &#125; from '@angular/router';
 
 constructor(private router: Router) &#123;&#125;
 
@@ -113,76 +113,76 @@ goToHome() &#123;
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">5. Route Parameters</h5>
+               <h5 class="fw-semibold text-dark">5. Route Parameters</h5>
                <p class="text-muted">
                     Route Parameters are used to pass dynamic values through the URL, such as a user ID or product ID.
                </p>
 
                <p class="fw-semibold mb-2">Route Configuration</p>
-               <pre class="code-example"><code>&#123;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&#123;
      path: 'user/:id',
      component: UserComponent
 &#125;</code></pre>
 
                <p class="fw-semibold mt-3 mb-2">HTML</p>
-               <pre class="code-example"><code>&lt;a [routerLink]="['/user', 101]"&gt;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&lt;a [routerLink]="['/user', 101]"&gt;
      View User
 &lt;/a&gt;</code></pre>
 
                <p class="fw-semibold mt-3 mb-2">TypeScript</p>
-               <pre class="code-example"><code>import &#123; ActivatedRoute &#125; from '@angular/router';
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>import &#123; ActivatedRoute &#125; from '@angular/router';
 
 constructor(private route: ActivatedRoute) &#123;
      const userId = this.route.snapshot.paramMap.get('id');
      console.log(userId);
 &#125;</code></pre>
 
-               <div class="example-output mt-3">
+               <div class="bg-success-subtle border rounded-3 p-3 mt-3">
                     <span class="small fw-semibold text-success">Example</span>
                     <p class="mb-0"><code>/user/101</code> → User ID: 101</p>
                </div>
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">6. Query Parameters</h5>
+               <h5 class="fw-semibold text-dark">6. Query Parameters</h5>
                <p class="text-muted">
                     Query Parameters are used to pass optional information through the URL, usually for filtering,
                     searching or pagination.
                </p>
 
-               <pre class="code-example"><code>&lt;a [routerLink]="['/products']"
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&lt;a [routerLink]="['/products']"
    [queryParams]="&#123; category: 'mobile', page: 1 &#125;"&gt;
      View Products
 &lt;/a&gt;</code></pre>
 
                <p class="fw-semibold mt-3 mb-2">TypeScript</p>
-               <pre class="code-example"><code>constructor(private route: ActivatedRoute) &#123;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>constructor(private route: ActivatedRoute) &#123;
      this.route.queryParamMap.subscribe(params =&gt; &#123;
           console.log(params.get('category'));
           console.log(params.get('page'));
      &#125;);
 &#125;</code></pre>
 
-               <div class="example-output mt-3">
+               <div class="bg-success-subtle border rounded-3 p-3 mt-3">
                     <span class="small fw-semibold text-success">Example URL</span>
                     <p class="mb-0"><code>/products?category=mobile&amp;page=1</code></p>
                </div>
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">7. Wildcard Route</h5>
+               <h5 class="fw-semibold text-dark">7. Wildcard Route</h5>
                <p class="text-muted">
                     A Wildcard Route uses ** to match any URL that does not match the defined routes.
                     It is commonly used to display a Page Not Found component.
                </p>
 
-               <pre class="code-example"><code>&#123;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&#123;
      path: '**',
      component: PageNotFoundComponent
 &#125;</code></pre>
@@ -193,15 +193,15 @@ constructor(private route: ActivatedRoute) &#123;
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">8. Child Routes (Nested Routing)</h5>
+               <h5 class="fw-semibold text-dark">8. Child Routes (Nested Routing)</h5>
                <p class="text-muted">
                     Child Routes allow us to define routes inside another route. They are useful for creating
                     layouts with nested views, such as a dashboard with multiple sections.
                </p>
 
-               <pre class="code-example"><code>&#123;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&#123;
      path: 'dashboard',
      component: DashboardComponent,
      children: [
@@ -220,10 +220,10 @@ constructor(private route: ActivatedRoute) &#123;
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
 
           <div class="card-body">
-               <pre class="code-example"><code>&#123;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&#123;
      path: 'dashboard',
      component: DashboardComponent,
      canActivate: [authGuard]
@@ -235,15 +235,15 @@ constructor(private route: ActivatedRoute) &#123;
           </div>
      </div>
 
-     <div class="card mb-4">
+     <div class="card mb-4 border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="section-title">10. Lazy Loading</h5>
+               <h5 class="fw-semibold text-dark">10. Lazy Loading</h5>
                <p class="text-muted">
                     Lazy Loading loads a feature's code only when the user navigates to that route.
                     It helps reduce the initial application loading cost.
                </p>
 
-               <pre class="code-example"><code>&#123;
+               <pre class="bg-dark text-light rounded-3 p-3 overflow-auto"><code>&#123;
      path: 'admin',
      loadComponent: () =&gt;
           import('./admin/admin.component')
@@ -257,9 +257,9 @@ constructor(private route: ActivatedRoute) &#123;
           </div>
      </div>
 
-     <div class="card revision-card">
+     <div class="card bg-light border shadow-sm rounded-3">
           <div class="card-body">
-               <h5 class="fw-bold mb-3">Quick Interview Revision</h5>
+               <h5 class="fw-semibold mb-3 text-dark">Quick Interview Revision</h5>
 
                <div class="table-responsive">
                     <table class="table table-bordered align-middle mb-0">

@@ -1,21 +1,21 @@
-<div class="container-fluid">
+<div class="container-fluid py-3">
      <div class="row mb-2">
           <div class="col-12">
-               <h3 class="fw-semibold mb-1">HTTP Client & Signals</h3>
+               <h1 class="h3 fw-semibold text-dark mb-1">HTTP Client & Signals</h1>
                <p class="text-muted mb-0">Practical example of API integration using Angular HttpClient and Signals.</p>
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-2">
+     <div class="card border shadow-sm rounded-3 mb-3">
           <div class="card-body p-4">
-               <h5 class="fw-semibold mb-3">Concept Overview</h5>
+               <h5 class="fw-semibold mb-3 text-dark">Concept Overview</h5>
 
                <div class="row g-4">
                     <div class="col-12 col-lg-6">
                          <div class="border rounded-3 p-3 h-100">
                               <div class="d-flex align-items-center gap-2 mb-2">
                                    <span class="badge bg-primary-subtle text-primary">HttpClient</span>
-                                   <h6 class="fw-semibold mb-0">HTTP Client</h6>
+                                   <h6 class="fw-semibold mb-0 text-dark">HTTP Client</h6>
                               </div>
                               <p class="text-muted small mb-2">
                                    Angular HttpClient is a built-in service used to communicate with backend APIs
@@ -28,7 +28,7 @@
                          <div class="border rounded-3 p-3 h-100">
                               <div class="d-flex align-items-center gap-2 mb-2">
                                    <span class="badge bg-success-subtle text-success">Signals</span>
-                                   <h6 class="fw-semibold mb-0">Angular Signals</h6>
+                                   <h6 class="fw-semibold mb-0 text-dark">Angular Signals</h6>
                               </div>
                               <p class="text-muted small mb-2">
                                    Signals are reactive primitives used to manage application state.
@@ -40,12 +40,12 @@
           </div>
      </div>
 
-     <div class="card border-0 mb-2 shadow-sm">
+     <div class="card border shadow-sm rounded-3 mb-3">
           <div class="card-body p-4">
 
                <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-2">
                     <div>
-                         <h5 class="fw-semibold">Users Data</h5>
+                         <h2 class="h5 fw-semibold text-dark mb-0">Users Data</h2>
                     </div>
 
                     <button type="button" class="btn btn-primary" (click)="createNewPost()">
@@ -76,7 +76,7 @@
                               <tr>
                                    <td class="fw-semibold">{{ user.id }}</td>
                                    <td class="text-break">{{ user.title }}</td>
-                                   <td class="text-muted small" style="min-width: 250px;">
+                                   <td class="text-muted small">
                                         {{ user.body }}
                                    </td>
                                    <td class="text-end text-nowrap">
@@ -98,7 +98,7 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-2">
+     <div class="card border shadow-sm rounded-3 mb-3">
           <div class="card-body p-4">
 
                <div class="d-flex align-items-center gap-2 mb-3">
@@ -106,7 +106,7 @@
                          <i class="bi bi-database-gear text-primary fs-5"></i>
                     </div>
                     <div>
-                         <h5 class="fw-semibold mb-0">Resource API</h5>
+                         <h2 class="h5 fw-semibold text-dark mb-0">Resource API</h2>
                          <small class="text-muted">Angular Async Data Management</small>
                     </div>
                </div>
@@ -118,7 +118,7 @@
                </p>
 
                <div class="bg-light rounded-3 p-3 mb-4">
-                    <h6 class="fw-semibold mb-2">Available Resource API's</h6>
+                    <h6 class="fw-semibold mb-2 text-dark">Available Resource API's</h6>
                     <p class="text-muted small mb-0">
                          Angular provides three main ways to create and manage asynchronous resources,
                          depending on the data source and the type of operation.
@@ -133,7 +133,7 @@
                                    <span class="badge bg-primary bg-opacity-10 text-primary p-2">
                                         01
                                    </span>
-                                   <h6 class="fw-semibold mb-0">resource()</h6>
+                                   <h6 class="fw-semibold mb-0 text-dark">resource()</h6>
                               </div>
                               <p class="text-secondary small mb-2">
                                    General-purpose asynchronous resource using a Promise-based loader.
@@ -148,7 +148,7 @@
                                    <span class="badge bg-success bg-opacity-10 text-success p-2">
                                         02
                                    </span>
-                                   <h6 class="fw-semibold mb-0">rxResource()</h6>
+                                   <h6 class="fw-semibold mb-0 text-dark">rxResource()</h6>
                               </div>
                               <p class="text-secondary small mb-2">
                                    Asynchronous resource that uses an RxJS Observable as its data source.
@@ -163,7 +163,7 @@
                                    <span class="badge bg-warning bg-opacity-10 text-warning p-2">
                                         03
                                    </span>
-                                   <h6 class="fw-semibold mb-0">httpResourse()</h6>
+                                   <h6 class="fw-semibold mb-0 text-dark">httpResourse()</h6>
                               </div>
                               <p class="text-secondary small mb-2">
                                    Reactive http requests using Angular httpClient.

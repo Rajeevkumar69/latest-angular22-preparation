@@ -1,12 +1,12 @@
-<div class="container-fluid ">
-     <div class="page-title mb-2">
-          <h3>Angular Zone.js & Zoneless Change Detection</h3>
-          <p class="text-muted small mb-0">
+<div class="container-fluid py-3">
+     <div class="mb-4">
+          <h3 class="h3 fw-semibold text-dark mb-1">Angular Zone.js & Zoneless Change Detection</h3>
+          <p class="text-muted mb-0">
                Understanding how Angular detects changes with and without Zone.js.
           </p>
      </div>
-     <div class="bg-light border-start border-4 border-primary rounded p-3 mb-2">
-          <h5 class="fw-semibold mb-2">What is Zone.js?</h5>
+     <div class="bg-light border-start border-4 border-primary rounded-3 p-3 mb-2">
+          <h5 class="fw-semibold mb-2 text-dark">What is Zone.js?</h5>
           <p class="mb-2">
                Zone.js is a library that helps Angular track asynchronous operations
                in an application and trigger change detection when those operations complete.
@@ -20,12 +20,12 @@
           </div>
      </div>
 
-     <h5 class="fw-bold mb-2">Zone-based vs Zoneless</h5>
+     <h5 class="fw-semibold mb-2 text-dark">Zone-based vs Zoneless</h5>
 
      <div class="row g-3 mb-2">
           <div class="col-md-6">
-               <div class="border rounded p-3 h-100">
-                    <h6 class="fw-bold text-primary mb-2">
+               <div class="border rounded-3 p-3 h-100">
+                    <h6 class="fw-semibold text-primary mb-2">
                          <i class="bi bi-arrow-repeat me-2"></i>
                          Zone-based Change Detection
                     </h6>
@@ -57,8 +57,8 @@
           </div>
 
           <div class="col-md-6">
-               <div class="border rounded p-3 h-100">
-                    <h6 class="fw-bold text-success mb-2">
+               <div class="border rounded-3 p-3 h-100">
+                    <h6 class="fw-semibold text-success mb-2">
                          <i class="bi bi-lightning-charge me-2"></i>
                          Zoneless Change Detection
                     </h6>
@@ -93,12 +93,12 @@
      </div>
 
      <div class="mb-2">
-          <h5 class="fw-bold mb-2">What triggers change detection in Zoneless?</h5>
+          <h5 class="fw-semibold mb-2 text-dark">What triggers change detection in Zoneless?</h5>
           <p class="text-muted mb-2">
                Angular uses explicit notifications to determine when a component needs checking.
           </p>
 
-          <div class="border rounded p-3">
+          <div class="border rounded-3 p-3">
                <div class="row g-3">
                     <div class="col-md-6">
                          <div class="d-flex gap-2">
@@ -152,7 +152,7 @@
      </div>
 
      <div class="mb-2">
-          <h5 class="fw-bold mb-2">Advantages of Zoneless</h5>
+          <h5 class="fw-semibold mb-2 text-dark">Advantages of Zoneless</h5>
           <div class="row g-3">
                <div class="col-md-6">
                     <div class="border-start border-4 border-info ps-3 py-2">
@@ -200,8 +200,8 @@
           </div>
      </div>
 
-     <div class="bg-light rounded p-3 mt-4">
-          <h6 class="fw-bold mb-1">Key Takeaway</h6>
+     <div class="bg-light rounded-3 p-3 mt-4">
+          <h6 class="fw-semibold mb-1 text-dark">Key Takeaway</h6>
           <p class="mb-0">
                Zone-based Angular uses Zone.js to detect asynchronous operations,
                whereas Zoneless Angular uses explicit notifications to schedule

@@ -1,40 +1,40 @@
-<div class="container-fluid">
+<div class="container-fluid py-3">
 
      <div class="mb-4">
-          <h2 class="page-title mt-2">Angular Components</h2>
+          <h2 class="h3 fw-semibold text-dark mb-1">Angular Components</h2>
           <p class="text-muted mb-0">
                Learn how to create, configure and render reusable Angular components.
           </p>
      </div>
 
-     <div class="overview-card mb-4">
+     <div class="card border shadow-sm rounded-3 p-4 mb-4">
           <div class="row g-3">
 
                <div class="col-md-4">
-                    <div class="overview-item">
-                         <div class="overview-number">01</div>
+                    <div class="d-flex align-items-center gap-3">
+                         <div class="badge bg-primary-subtle text-primary">01</div>
                          <div>
-                              <h6>Component Creation</h6>
+                              <h6 class="fw-semibold text-dark">Component Creation</h6>
                               <p>Angular CLI commands</p>
                          </div>
                     </div>
                </div>
 
                <div class="col-md-4">
-                    <div class="overview-item">
-                         <div class="overview-number">02</div>
+                    <div class="d-flex align-items-center gap-3">
+                         <div class="badge bg-primary-subtle text-primary">02</div>
                          <div>
-                              <h6>Component Structure</h6>
+                              <h6 class="fw-semibold text-dark">Component Structure</h6>
                               <p>Files and decorator</p>
                          </div>
                     </div>
                </div>
 
                <div class="col-md-4">
-                    <div class="overview-item">
-                         <div class="overview-number">03</div>
+                    <div class="d-flex align-items-center gap-3">
+                         <div class="badge bg-primary-subtle text-primary">03</div>
                          <div>
-                              <h6>Component Rendering</h6>
+                              <h6 class="fw-semibold text-dark">Component Rendering</h6>
                               <p>Parent and child components</p>
                          </div>
                     </div>
@@ -43,12 +43,12 @@
           </div>
      </div>
 
-     <section class="content-card mb-4">
+     <section class="card border shadow-sm rounded-3 p-4 mb-4">
 
-          <div class="section-heading">
-               <span class="topic-number">01</span>
+          <div class="d-flex align-items-center gap-3 mb-3">
+               <span class="badge bg-primary-subtle text-primary">01</span>
                <div>
-                    <h4>What is a Component?</h4>
+                    <h4 class="fw-semibold text-dark">What is a Component?</h4>
                     <p>Introduction to Angular components</p>
                </div>
           </div>
@@ -59,33 +59,33 @@
                and consists of a TypeScript class, HTML template and styles.
           </p>
 
-          <div class="component-structure mt-4">
+          <div class="bg-light border rounded-3 p-4 text-center mt-4">
 
-               <div class="main-component">
+               <div class="bg-primary-subtle text-primary border rounded-3 p-3 mx-auto">
                     <strong>Angular Component</strong>
                     <small>UI Building Block</small>
                </div>
 
-               <div class="structure-line"></div>
+               <div class="border-start mx-auto my-2"></div>
 
                <div class="row g-3">
 
-                    <div class="col-4">
-                         <div class="structure-child">
+                    <div class="col-12 col-sm-4">
+                         <div class="border rounded-3 p-3">
                               <strong>TypeScript</strong>
                               <small>Component Logic</small>
                          </div>
                     </div>
 
-                    <div class="col-4">
-                         <div class="structure-child">
+                    <div class="col-12 col-sm-4">
+                         <div class="border rounded-3 p-3">
                               <strong>HTML</strong>
                               <small>UI Template</small>
                          </div>
                     </div>
 
-                    <div class="col-4">
-                         <div class="structure-child">
+                    <div class="col-12 col-sm-4">
+                         <div class="border rounded-3 p-3">
                               <strong>CSS</strong>
                               <small>Component Styles</small>
                          </div>
@@ -96,21 +96,21 @@
 
      </section>
 
-     <section class="content-card mb-4">
+     <section class="card border shadow-sm rounded-3 p-4 mb-4">
 
-          <div class="section-heading">
-               <span class="topic-number">02</span>
+          <div class="d-flex align-items-center gap-3 mb-3">
+               <span class="badge bg-primary-subtle text-primary">02</span>
                <div>
-                    <h4>Creating Components</h4>
+                    <h4 class="fw-semibold text-dark">Creating Components</h4>
                     <p>Generate components using Angular CLI</p>
                </div>
           </div>
 
           <p>Angular CLI provides commands to generate new components.</p>
 
-          <div class="code-example">
+          <div class="bg-dark text-light rounded-3 p-3 overflow-auto">
 
-               <div class="code-header">
+               <div class="d-flex justify-content-between small text-white-50 mb-2">
                     <span>Terminal</span>
                     <span>Angular CLI</span>
                </div>
@@ -120,53 +120,53 @@
 
           </div>
 
-          <div class="info-note mt-3">
+          <div class="alert alert-info mt-3">
                <strong>Tip:</strong> Both commands perform the same operation.
                <code>ng g c</code> is the shorthand syntax.
           </div>
 
      </section>
 
-     <section class="content-card mb-4">
+     <section class="card border shadow-sm rounded-3 p-4 mb-4">
 
-          <div class="section-heading">
-               <span class="topic-number">03</span>
+          <div class="d-flex align-items-center gap-3 mb-3">
+               <span class="badge bg-primary-subtle text-primary">03</span>
                <div>
-                    <h4>Component File Structure</h4>
+                    <h4 class="fw-semibold text-dark">Component File Structure</h4>
                     <p>Files generated by Angular CLI</p>
                </div>
           </div>
 
-          <div class="folder-structure">
+          <div class="border rounded-3 p-3">
 
-               <div class="folder-title">components / header /</div>
+               <div class="fw-semibold text-dark mb-2">components / header /</div>
 
-               <div class="file-row">
-                    <span class="file-type ts">TS</span>
+               <div class="d-flex align-items-center gap-3 py-3 border-bottom">
+                    <span class="badge bg-primary-subtle text-primary">TS</span>
                     <div>
                          <strong>header.ts</strong>
                          <small>Component class and logic</small>
                     </div>
                </div>
 
-               <div class="file-row">
-                    <span class="file-type html">HTML</span>
+               <div class="d-flex align-items-center gap-3 py-3 border-bottom">
+                    <span class="badge bg-warning-subtle text-warning">HTML</span>
                     <div>
                          <strong>header.html</strong>
                          <small>Component HTML template</small>
                     </div>
                </div>
 
-               <div class="file-row">
-                    <span class="file-type css">CSS</span>
+               <div class="d-flex align-items-center gap-3 py-3 border-bottom">
+                    <span class="badge bg-info-subtle text-info">CSS</span>
                     <div>
                          <strong>header.css</strong>
                          <small>Component-specific styling</small>
                     </div>
                </div>
 
-               <div class="file-row">
-                    <span class="file-type spec">TEST</span>
+               <div class="d-flex align-items-center gap-3 py-3 border-bottom">
+                    <span class="badge bg-success-subtle text-success">TEST</span>
                     <div>
                          <strong>header.spec.ts</strong>
                          <small>Unit testing file</small>
@@ -177,12 +177,12 @@
 
      </section>
 
-     <section class="content-card mb-4">
+     <section class="card border shadow-sm rounded-3 p-4 mb-4">
 
-          <div class="section-heading">
-               <span class="topic-number">04</span>
+          <div class="d-flex align-items-center gap-3 mb-3">
+               <span class="badge bg-primary-subtle text-primary">04</span>
                <div>
-                    <h4>@Component Decorator</h4>
+                    <h4 class="fw-semibold text-dark">@Component Decorator</h4>
                     <p>Configure component metadata</p>
                </div>
           </div>
@@ -192,9 +192,9 @@
                how to create and use a component.
           </p>
 
-          <div class="code-example">
+          <div class="bg-dark text-light rounded-3 p-3 overflow-auto">
 
-               <div class="code-header">
+               <div class="d-flex justify-content-between small text-white-50 mb-2">
                     <span>header.ts</span>
                     <span>TypeScript</span>
                </div>
@@ -214,29 +214,29 @@ export class HeaderComponent {{ '{' }}
 
           </div>
 
-          <div class="metadata-list mt-3">
+          <div class="list-group list-group-flush mt-3">
 
-               <div class="metadata-item">
+               <div class="list-group-item d-flex flex-wrap gap-2">
                     <strong>selector</strong>
                     <span>HTML tag used to render the component.</span>
                </div>
 
-               <div class="metadata-item">
+               <div class="list-group-item d-flex flex-wrap gap-2">
                     <strong>standalone</strong>
                     <span>Defines standalone component configuration.</span>
                </div>
 
-               <div class="metadata-item">
+               <div class="list-group-item d-flex flex-wrap gap-2">
                     <strong>imports</strong>
                     <span>Dependencies required by the component template.</span>
                </div>
 
-               <div class="metadata-item">
+               <div class="list-group-item d-flex flex-wrap gap-2">
                     <strong>templateUrl</strong>
                     <span>External HTML template file.</span>
                </div>
 
-               <div class="metadata-item">
+               <div class="list-group-item d-flex flex-wrap gap-2">
                     <strong>styleUrl</strong>
                     <span>External component stylesheet.</span>
                </div>
@@ -245,12 +245,12 @@ export class HeaderComponent {{ '{' }}
 
      </section>
 
-     <section class="content-card mb-4">
+     <section class="card border shadow-sm rounded-3 p-4 mb-4">
 
-          <div class="section-heading">
-               <span class="topic-number">05</span>
+          <div class="d-flex align-items-center gap-3 mb-3">
+               <span class="badge bg-primary-subtle text-primary">05</span>
                <div>
-                    <h4>Standalone Components</h4>
+                    <h4 class="fw-semibold text-dark">Standalone Components</h4>
                     <p>Understanding standalone architecture</p>
                </div>
           </div>
@@ -261,9 +261,9 @@ export class HeaderComponent {{ '{' }}
                an NgModule declaration.
           </p>
 
-          <div class="code-example">
+          <div class="bg-dark text-light rounded-3 p-3 overflow-auto">
 
-               <div class="code-header">
+               <div class="d-flex justify-content-between small text-white-50 mb-2">
                     <span>dashboard.ts</span>
                     <span>TypeScript</span>
                </div>
@@ -287,19 +287,19 @@ export class DashboardComponent {{ '{' }}
 
           </div>
 
-          <div class="info-note mt-3">
+          <div class="alert alert-info mt-3">
                <strong>Important:</strong> Standalone components manage their
                own template dependencies through the imports array.
           </div>
 
      </section>
 
-     <section class="content-card mb-4">
+     <section class="card border shadow-sm rounded-3 p-4 mb-4">
 
-          <div class="section-heading">
-               <span class="topic-number">06</span>
+          <div class="d-flex align-items-center gap-3 mb-3">
+               <span class="badge bg-primary-subtle text-primary">06</span>
                <div>
-                    <h4>Rendering Components</h4>
+                    <h4 class="fw-semibold text-dark">Rendering Components</h4>
                     <p>Using component selectors in HTML</p>
                </div>
           </div>
@@ -310,26 +310,26 @@ export class DashboardComponent {{ '{' }}
           </p>
 
 
-          <div class="render-diagram">
+          <div class="bg-light border rounded-3 p-4 text-center">
 
-               <div class="parent-node">
+               <div class="bg-primary-subtle text-primary border rounded-3 p-3 mx-auto">
                     <strong>App Component</strong>
                     <small>Parent Component</small>
                </div>
 
-               <div class="tree-line"></div>
+               <div class="border-start mx-auto my-2"></div>
 
                <div class="row g-3">
 
-                    <div class="col-6">
-                         <div class="child-node">
+                    <div class="col-12 col-sm-6">
+                         <div class="border rounded-3 p-3">
                               <strong>Header Component</strong>
                               <small>app-header</small>
                          </div>
                     </div>
 
-                    <div class="col-6">
-                         <div class="child-node">
+                    <div class="col-12 col-sm-6">
+                         <div class="border rounded-3 p-3">
                               <strong>Footer Component</strong>
                               <small>app-footer</small>
                          </div>
@@ -339,9 +339,9 @@ export class DashboardComponent {{ '{' }}
           </div>
 
 
-          <div class="code-example mt-4">
+          <div class="bg-dark text-light rounded-3 p-3 overflow-auto mt-4">
 
-               <div class="code-header">
+               <div class="d-flex justify-content-between small text-white-50 mb-2">
                     <span>app.ts</span>
                     <span>TypeScript</span>
                </div>
@@ -366,9 +366,9 @@ export class AppComponent {{ '{' }}
           </div>
 
 
-          <div class="code-example mt-3">
+          <div class="bg-dark text-light rounded-3 p-3 overflow-auto mt-3">
 
-               <div class="code-header">
+               <div class="d-flex justify-content-between small text-white-50 mb-2">
                     <span>app.html</span>
                     <span>HTML</span>
                </div>
@@ -383,15 +383,15 @@ export class AppComponent {{ '{' }}
 
           </div>
 
-          <div class="info-note mt-3">
+          <div class="alert alert-info mt-3">
                <strong>Remember:</strong> Import the child component class into
                the parent's imports array before using its selector.
           </div>
 
      </section>
 
-     <section class="summary-card">
-          <h4>Component Concepts Covered</h4>
+     <section class="card border shadow-sm rounded-3 p-4 bg-primary-subtle">
+          <h4 class="fw-semibold text-dark">Component Concepts Covered</h4>
 
           <div class="row g-3 mt-2">
 

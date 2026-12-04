@@ -1,6 +1,6 @@
-<div class="container-fluid">
+<div class="container-fluid py-3">
      <div class="mb-2">
-          <h2 class="page-title mt-2">Angular Component Lifecycle</h2>
+          <h1 class="h3 fw-semibold text-dark mb-1">Angular Component Lifecycle</h1>
           <p class="text-muted mb-0">
                Angular calls at different stages of a component's life cycle. These hooks allow developers to execute
                specific code at specific points such as when a component is initialized, updated or destroyed.
@@ -9,17 +9,16 @@
 
      <div class="row">
           <div class="col-12 mt-2">
-               <div class="card border-0 shadow-sm">
+               <div class="card border shadow-sm rounded-3">
                     <div class="card-body">
                          <div class="row g-3 align-items-stretch text-center">
 
                               <div class="col-12 col-sm-6 col-lg">
                                    <div class="h-100 rounded-3 p-3 bg-primary bg-opacity-10">
-                                        <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3"
-                                             style="width:48px;height:48px;">
+                                        <div class="rounded-circle bg-primary text-white d-flex align-items-center justify-content-center mx-auto mb-3 p-3">
                                              <i class="bi bi-puzzle-fill fs-4"></i>
                                         </div>
-                                        <h6 class="fw-bold">Create</h6>
+                                        <h6 class="fw-semibold text-dark">Create</h6>
                                         <p class="small text-muted mb-0">Angular creates an instance of the component.
                                         </p>
                                    </div>
@@ -27,22 +26,20 @@
 
                               <div class="col-12 col-sm-6 col-lg">
                                    <div class="h-100 rounded-3 p-3 bg-success bg-opacity-10">
-                                        <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center mx-auto mb-3"
-                                             style="width:48px;height:48px;">
+                                        <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center mx-auto mb-3 p-3">
                                              <i class="bi bi-gear-fill fs-4"></i>
                                         </div>
-                                        <h6 class="fw-bold">Initialize</h6>
+                                        <h6 class="fw-semibold text-dark">Initialize</h6>
                                         <p class="small text-muted mb-0">The component is set up and initialized.</p>
                                    </div>
                               </div>
 
                               <div class="col-12 col-sm-6 col-lg">
                                    <div class="h-100 rounded-3 p-3 bg-warning bg-opacity-10">
-                                        <div class="rounded-circle bg-warning text-dark d-flex align-items-center justify-content-center mx-auto mb-3"
-                                             style="width:48px;height:48px;">
+                                        <div class="rounded-circle bg-warning text-dark d-flex align-items-center justify-content-center mx-auto mb-3 p-3">
                                              <i class="bi bi-arrow-repeat fs-4"></i>
                                         </div>
-                                        <h6 class="fw-bold">Change Detection</h6>
+                                        <h6 class="fw-semibold text-dark">Change Detection</h6>
                                         <p class="small text-muted mb-0">Angular checks for changes in data and inputs.
                                         </p>
                                    </div>
@@ -50,22 +47,20 @@
 
                               <div class="col-12 col-sm-6 col-lg">
                                    <div class="h-100 rounded-3 p-3 bg-info bg-opacity-10">
-                                        <div class="rounded-circle bg-info text-white d-flex align-items-center justify-content-center mx-auto mb-3"
-                                             style="width:48px;height:48px;">
+                                        <div class="rounded-circle bg-info text-white d-flex align-items-center justify-content-center mx-auto mb-3 p-3">
                                              <i class="bi bi-display fs-4"></i>
                                         </div>
-                                        <h6 class="fw-bold">Render</h6>
+                                        <h6 class="fw-semibold text-dark">Render</h6>
                                         <p class="small text-muted mb-0">The component is rendered on the web page.</p>
                                    </div>
                               </div>
 
                               <div class="col-12 col-sm-6 col-lg">
                                    <div class="h-100 rounded-3 p-3 bg-danger bg-opacity-10">
-                                        <div class="rounded-circle bg-danger text-white d-flex align-items-center justify-content-center mx-auto mb-3"
-                                             style="width:48px;height:48px;">
+                                        <div class="rounded-circle bg-danger text-white d-flex align-items-center justify-content-center mx-auto mb-3 p-3">
                                              <i class="bi bi-trash3-fill fs-4"></i>
                                         </div>
-                                        <h6 class="fw-bold">Destroy</h6>
+                                        <h6 class="fw-semibold text-dark">Destroy</h6>
                                         <p class="small text-muted mb-0">The component is cleaned up and removed.</p>
                                    </div>
                               </div>
@@ -80,9 +75,9 @@
           </div>
 
           <div class="col-12 mt-2">
-               <div class="card border-0 shadow-sm">
+               <div class="card border shadow-sm rounded-3">
                     <div class="card-body">
-                         <h5 class="fw-bold mb-3">Lifecycle Execution Order</h5>
+                         <h5 class="fw-semibold mb-3 text-dark">Lifecycle Execution Order</h5>
 
                          <div class="d-flex flex-wrap gap-2">
                               <span class="badge bg-secondary p-2">Constructor</span>
@@ -107,12 +102,12 @@
           </div>
 
           <div class="col-12 mt-2">
-               <div class="card border-0 shadow-sm">
+               <div class="card border shadow-sm rounded-3">
                     <div class="card-body">
-                         <h5 class="fw-bold mb-3">Initialize</h5>
+                         <h5 class="fw-semibold mb-3 text-dark">Initialize</h5>
 
                          <div class="mb-4">
-                              <h6 class="fw-bold">1. ngOnChanges</h6>
+                              <h6 class="fw-semibold text-dark">1. ngOnChanges</h6>
                               <p class="text-muted">
                                    This hook runs whenever an input property changes. It also runs when
                                    Angular initializes the component's input properties, before ngOnInit.
@@ -124,7 +119,7 @@
                          <hr>
 
                          <div>
-                              <h6 class="fw-bold">2. ngOnInit</h6>
+                              <h6 class="fw-semibold text-dark">2. ngOnInit</h6>
                               <p class="text-muted">
                                    This hook runs once after Angular initializes the component's input properties.
                               </p>
@@ -137,12 +132,12 @@
           </div>
 
           <div class="col-12 mt-2">
-               <div class="card border-0 shadow-sm">
+               <div class="card shadow-sm border rounded-3">
                     <div class="card-body">
-                         <h5 class="fw-bold mb-3">Change Detection</h5>
+                         <h5 class="fw-semibold mb-3 text-dark">Change Detection</h5>
 
                          <div class="mb-4">
-                              <h6 class="fw-bold">3. ngDoCheck</h6>
+                              <h6 class="fw-semibold text-dark">3. ngDoCheck</h6>
                               <p class="text-muted">
                                    This hook allows developers to implement custom change detection logic.
                               </p>
@@ -154,7 +149,7 @@
                          <hr>
 
                          <div class="mb-4">
-                              <h6 class="fw-bold">4. ngAfterContentInit</h6>
+                              <h6 class="fw-semibold text-dark">4. ngAfterContentInit</h6>
                               <p class="text-muted">
                                    This hook runs once after Angular initializes the content projected into the
                                    component using ng-content.
@@ -167,7 +162,7 @@
                          <hr>
 
                          <div class="mb-4">
-                              <h6 class="fw-bold">5. ngAfterContentChecked</h6>
+                              <h6 class="fw-semibold text-dark">5. ngAfterContentChecked</h6>
                               <p class="text-muted">
                                    This hook runs whenever Angular checks the projected content of the component.
                               </p>
@@ -179,7 +174,7 @@
                          <hr>
 
                          <div class="mb-4">
-                              <h6 class="fw-bold">6. ngAfterViewInit</h6>
+                              <h6 class="fw-semibold text-dark">6. ngAfterViewInit</h6>
                               <p class="text-muted">
                                    This hook runs once after Angular initializes the component's view and child views.
                               </p>
@@ -191,7 +186,7 @@
                          <hr>
 
                          <div>
-                              <h6 class="fw-bold">7. ngAfterViewChecked</h6>
+                              <h6 class="fw-semibold text-dark">7. ngAfterViewChecked</h6>
                               <p class="text-muted">
                                    This hook runs whenever Angular checks the component's view and child views.
                               </p>
@@ -209,12 +204,12 @@
           </div>
 
           <div class="col-12 mt-2">
-               <div class="card border-0 shadow-sm">
+               <div class="card shadow-sm border rounded-3">
                     <div class="card-body">
-                         <h5 class="fw-bold mb-3">Render</h5>
+                         <h5 class="fw-semibold mb-3 text-dark">Render</h5>
 
                          <div class="mb-4">
-                              <h6 class="fw-bold">afterNextRender</h6>
+                              <h6 class="fw-semibold text-dark">afterNextRender</h6>
                               <p class="text-muted">
                                    This is a modern Angular render callback, not a lifecycle hook. It runs after Angular
                                    completes the next render.
@@ -227,7 +222,7 @@
                          <hr>
 
                          <div>
-                              <h6 class="fw-bold">afterEveryRender</h6>
+                              <h6 class="fw-semibold text-dark">afterEveryRender</h6>
                               <p class="text-muted">
                                    This is another modern Angular render callback, not a lifecycle hook. It runs after
                                    every Angular render.
@@ -246,12 +241,12 @@
           </div>
 
           <div class="col-12 mt-2">
-               <div class="card border-0 shadow-sm">
+               <div class="card shadow-sm border rounded-3">
                     <div class="card-body">
-                         <h5 class="fw-bold mb-3">Destroy</h5>
+                         <h5 class="fw-semibold mb-3 text-dark">Destroy</h5>
 
                          <div class="mb-4">
-                              <h6 class="fw-bold">8. ngOnDestroy</h6>
+                              <h6 class="fw-semibold text-dark">8. ngOnDestroy</h6>
                               <p class="text-muted">This hook runs just before Angular destroys a component.</p>
                               <p class="mb-1"><strong>When:</strong> Before the component is destroyed.</p>
                               <p class="mb-0"><strong>Use case:</strong> Cleanup tasks such as clearing timers,
@@ -261,7 +256,7 @@
                          <hr>
 
                          <div>
-                              <h6 class="fw-bold">DestroyRef</h6>
+                              <h6 class="fw-semibold text-dark">DestroyRef</h6>
                               <p class="text-muted">
                                    DestroyRef is a modern Angular API that allows developers to register cleanup logic
                                    when the component or service is destroyed.
@@ -276,9 +271,9 @@
           </div>
 
           <div class="col-12 mt-2">
-               <div class="card border-0 shadow-sm">
+               <div class="card shadow-sm border rounded-3">
                     <div class="card-body">
-                         <h5 class="fw-bold mb-3">Important Points to Remember</h5>
+                         <h5 class="fw-semibold mb-3 text-dark">Important Points to Remember</h5>
 
                          <ul class="text-muted mb-0">
                               <li class="mb-2">Constructor executes before Angular lifecycle hooks.</li>
@@ -297,12 +292,12 @@
           </div>
 
           <div class="col-12 mt-2 mb-3">
-               <div class="card border-0 shadow-sm">
+               <div class="card shadow-sm border rounded-3">
                     <div class="card-body text-center">
-                         <h5 class="fw-bold mb-2">Interactive Counter</h5>
+                         <h5 class="fw-semibold mb-2 text-dark">Interactive Counter</h5>
                          <p class="text-muted small">Update the signal value and observe the Angular render cycle.</p>
 
-                         <h1 class="display-3 fw-bold text-primary">{{ counter() }}</h1>
+                         <h1 class="display-3 fw-semibold text-primary">{{ counter() }}</h1>
 
                          <button type="button" class="btn btn-primary btn-sm px-4" (click)="counter.update(c => c + 1)">
                               <i class="bi bi-plus-circle me-1"></i>

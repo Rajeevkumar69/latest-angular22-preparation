@@ -1,12 +1,12 @@
-<div class="container-fluid ">
+<div class="container-fluid py-3">
      <div class="mb-4">
-          <h2 class="fw-bold mt-2">Directives</h2>
-          <p class="text-secondary">Dynamically change the appearance and behavior of HTML elements.</p>
+          <h2 class="h3 fw-semibold text-dark mb-1">Directives</h2>
+          <p class="text-muted mb-0">Dynamically change the appearance and behavior of HTML elements.</p>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold">What are Directives?</h5>
+               <h5 class="fw-semibold text-dark">What are Directives?</h5>
                <p class="text-secondary mb-0">
                     A Directives is a class in Angular that allows us to add custom behaviours to elements or change
                     their apperance & structure in the DOM
@@ -14,9 +14,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-header bg-white py-3">
-               <h5 class="fw-bold mb-0">01. NgClass</h5>
+               <h5 class="fw-semibold mb-0 text-dark">01. NgClass</h5>
                <small class="text-secondary">Dynamic CSS Classes</small>
           </div>
 
@@ -28,8 +28,8 @@
                <div class="row g-3">
                     <div class="col-md-4">
                          <div class="border rounded-3 p-3">
-                              <h6 class="fw-semibold">Default Class</h6>
-                              <p class="p-3 text-white rounded mb-0" [ngClass]="defaultBgColor">
+                              <h6 class="fw-semibold text-dark">Default Class</h6>
+                              <p class="p-3 text-white rounded-3 mb-0" [ngClass]="defaultBgColor">
                                    P-Tag
                               </p>
                          </div>
@@ -37,8 +37,8 @@
 
                     <div class="col-md-4">
                          <div class="border rounded-3 p-3">
-                              <h6 class="fw-semibold">Conditional Class</h6>
-                              <div class="p-3 text-white rounded"
+                              <h6 class="fw-semibold text-dark">Conditional Class</h6>
+                              <div class="p-3 text-white rounded-3"
                                    [ngClass]="isCheckActive ? 'bg-primary' : 'bg-warning'">
                                    {{ isCheckActive ? 'Active' : 'Inactive' }}
                               </div>
@@ -47,8 +47,8 @@
 
                     <div class="col-md-4">
                          <div class="border rounded-3 p-3">
-                              <h6 class="fw-semibold">Dynamic Class</h6>
-                              <div class="p-3 text-white rounded" [ngClass]="globalColor">
+                              <h6 class="fw-semibold text-dark">Dynamic Class</h6>
+                              <div class="p-3 text-white rounded-3" [ngClass]="globalColor">
                                    Global Color
                               </div>
                          </div>
@@ -70,9 +70,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-header bg-white py-3">
-               <h5 class="fw-bold mb-0">02. NgStyle</h5>
+               <h5 class="fw-semibold mb-0 text-dark">02. NgStyle</h5>
                <small class="text-secondary">Dynamic Inline Styling</small>
           </div>
 
@@ -94,9 +94,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-header bg-white py-3">
-               <h5 class="fw-bold mb-0">03. NgModel</h5>
+               <h5 class="fw-semibold mb-0 text-dark">03. NgModel</h5>
                <small class="text-secondary">Two-Way Data Binding</small>
           </div>
 
@@ -114,9 +114,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-header bg-white py-3">
-               <h5 class="fw-bold mb-0">04. NgStyle – Circle / Square</h5>
+               <h5 class="fw-semibold mb-0 text-dark">04. NgStyle – Circle / Square</h5>
                <small class="text-secondary">Dynamic Shape Styling</small>
           </div>
 
@@ -138,9 +138,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm mb-4">
+     <div class="card shadow-sm mb-4 border rounded-3">
           <div class="card-header bg-white py-3">
-               <h5 class="fw-bold mb-0">05. Custom Directive</h5>
+               <h5 class="fw-semibold mb-0 text-dark">05. Custom Directive</h5>
           </div>
 
           <div class="card-body p-4">
@@ -154,7 +154,7 @@
 
                <div class="border rounded-3 p-4 text-center" tabindex="0">
 
-                    <h6 appTextStyle>Custom Text Color Style Directive</h6>
+                    <h6 class="fw-semibold text-dark" appTextStyle>Custom Text Color Style Directive</h6>
                     <hr>
                     <br><br>
                     <p class="text-secondary mb-0" appHoverStyle>
@@ -164,9 +164,9 @@
           </div>
      </div>
 
-     <div class="card border-0 shadow-sm">
+     <div class="card shadow-sm border rounded-3">
           <div class="card-body p-4">
-               <h5 class="fw-bold mb-3">Interview Quick Notes</h5>
+               <h5 class="fw-semibold mb-3 text-dark">Interview Quick Notes</h5>
 
                <div class="table-responsive">
                     <table class="table table-bordered align-middle mb-0">

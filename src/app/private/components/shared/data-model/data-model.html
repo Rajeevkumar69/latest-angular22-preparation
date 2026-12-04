@@ -1,40 +1,40 @@
-<h2 mat-dialog-title>Angular model() Signal</h2>
+<h2 mat-dialog-title class="h4 fw-semibold text-dark border-bottom px-4 py-3 mb-0">Angular model() Signal</h2>
 
-<mat-dialog-content class="mat-typography">
-     <h6>What is model() Signal?</h6>
-     <p class="pt-1">
+<mat-dialog-content class="px-4 pt-3 pb-0">
+     <h3 class="h6 fw-semibold text-dark mb-2">What is model() Signal?</h3>
+     <p class="text-secondary mb-3">
           Angular's model() creates a writable signal that supports two-way
           data binding between parent and child components.
      </p>
-     <hr>
-     <h6>How It Works</h6>
-     <p>
+     <hr class="my-3">
+     <h3 class="h6 fw-semibold text-dark mb-2">How It Works</h3>
+     <p class="text-secondary mb-3">
           The parent passes a signal to the child using <code>[(propertyName)]</code>.
           Both components can update the value, and changes are automatically synchronized.
      </p>
-     <hr>
-     <h6>Real-World Example</h6>
-     <p>
+     <hr class="my-3">
+     <h3 class="h6 fw-semibold text-dark mb-2">Real-World Example</h3>
+     <p class="text-secondary mb-3">
           Modal visibility: Parent opens the modal by setting isOpen to true.
           Child closes it by setting isOpen to false. Both components reflect
           the updated state automatically.
      </p>
-     <hr>
-     <h6>Syntax</h6>
-     <p>
+     <hr class="my-3">
+     <h3 class="h6 fw-semibold text-dark mb-2">Syntax</h3>
+     <p class="text-secondary mb-3">
           Child: <code>isOpen = model(false);</code> <br>
           Parent: <code>[(isOpen)]="isModalOpen"</code>
      </p>
 
-     <hr>
-     <h6>When to Use</h6>
-     <p>
+     <hr class="my-3">
+     <h3 class="h6 fw-semibold text-dark mb-2">When to Use</h3>
+     <p class="text-secondary mb-3">
           Use model() for reusable components such as modals, pagination,
           toggle switches, sliders and dropdowns where both parent and child
           need to update the same value.
      </p>
 </mat-dialog-content>
 
-<mat-dialog-actions align="end">
-     <button mat-button (click)="closeDialog()">Cancel</button>
+<mat-dialog-actions align="end" class="px-4 py-3">
+     <button class="btn btn-outline-secondary" (click)="closeDialog()">Cancel</button>
 </mat-dialog-actions>
