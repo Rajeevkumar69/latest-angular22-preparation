@@ -61,6 +61,8 @@ export class Login implements OnInit {
                this.storageService.setUserLoggedIn(true)
                this.router.navigate(['/dashboard'])
                return;
+          } else {
+               alert('Please enter correct credentials!');
           }
      }
 
