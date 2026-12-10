@@ -1,6 +1,6 @@
 import { CommonModule } from '@angular/common';
-import { Component, OnInit } from '@angular/core';
-import { Router, RouterModule } from '@angular/router';
+import { Component } from '@angular/core';
+import { RouterModule } from '@angular/router';
 import { MenuItem } from '../../../shared/interfaces/common.interface';
 
 @Component({
@@ -9,7 +9,7 @@ import { MenuItem } from '../../../shared/interfaces/common.interface';
      styleUrl: './sidebar.scss',
      templateUrl: './sidebar.html'
 })
-export class Sidebar implements OnInit {
+export class Sidebar {
      public menuItems: MenuItem[] = [
           {
                label: 'Dashboard',
@@ -142,18 +142,4 @@ export class Sidebar implements OnInit {
                icon: ''
           },
      ];
-
-     constructor(private router: Router) { }
-
-     ngOnInit(): void {
-
-     }
-
-     public navigate(route: string): void {
-          this.router.navigate([route]);
-     }
-
-     public isActive(route: string): boolean {
-          return this.router.url === route;
-     }
 }
