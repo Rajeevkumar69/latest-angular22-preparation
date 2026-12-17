@@ -6,9 +6,9 @@ import { provideOptimus } from '@openng/optimus-ui/config';
 import Aura from '@openng/optimus-ui-themes/aura';
 import { provideHttpClient, withInterceptors } from '@angular/common/http';
 import { appVersionInterceptor } from './private/shared/interceptors/app-version.interceptor';
-import { authTokenInterceptor } from './private/shared/interceptors/auth-token.interceptor';
 import { globalErrorInterceptor } from './private/shared/interceptors/global-error.interceptor';
 import { apiLoggingInterceptor } from './private/shared/interceptors/api-logging.interceptor';
+import { authTokenInterceptor } from './private/shared/interceptors/auth-token.interceptor';
 
 export const appConfig: ApplicationConfig = {
      providers: [
@@ -16,7 +16,7 @@ export const appConfig: ApplicationConfig = {
           provideAnimationsAsync(),
           provideRouter(routes),
           provideHttpClient(
-               withInterceptors([appVersionInterceptor, authTokenInterceptor, globalErrorInterceptor, apiLoggingInterceptor])
+               withInterceptors([appVersionInterceptor, globalErrorInterceptor, apiLoggingInterceptor, authTokenInterceptor])
           ),
           provideOptimus({
                theme: {
