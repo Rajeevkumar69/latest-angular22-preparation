@@ -1,20 +1,16 @@
-import { HttpInterceptorFn, HttpErrorResponse } from '@angular/common/http';
-import { catchError, throwError } from 'rxjs';
+import { HttpErrorResponse, HttpInterceptorFn } from "@angular/common/http";
+import { catchError, throwError } from "rxjs";
 
 export const authTokenInterceptor: HttpInterceptorFn = (req, next) => {
 
      const userToken = localStorage.getItem('userToken');
 
-     // Attach token to every API request
-     const modifiedReq = userToken
-          ? req.clone({
-               setHeaders: {
-                    Authorization: `Bearer ${userToken}`
-               }
-          })
-          : req;
+     const modifiedReq = userToken ? req.clone({
+          setHeaders: {
+               Authorization: `Bearer ${userToken}`
+          }
+     }) : req;
 
-     // Handle API response and errors
      return next(modifiedReq).pipe(
           catchError((error: HttpErrorResponse) => {
 
@@ -46,4 +42,4 @@ export const authTokenInterceptor: HttpInterceptorFn = (req, next) => {
                return throwError(() => error);
           })
      );
-};
+}
